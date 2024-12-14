@@ -1,0 +1,10 @@
+<html>
+ <head>
+  <title>Тест</title>
+ </head>
+ <body>
+  <h1>Тест</h1>
+  <p>
+   Тест</p>
+ </body>
+</html>
